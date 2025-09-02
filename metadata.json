@@ -1,0 +1,8 @@
+{
+  "name": "Digital Krishi Assistant",
+  "description": "An AI-powered advisory system providing farmers with expert guidance on crop management, pest control, and sustainable farming practices using a simple chat interface.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
